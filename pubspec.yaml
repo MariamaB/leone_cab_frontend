@@ -2,7 +2,7 @@ name: leone_cab_frontend
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
 # The following defines the version and build number for your application.
 # A version number is three numbers separated by dots, like 1.2.43
@@ -31,10 +31,11 @@ dependencies:
   flutter:
     sdk: flutter
 
-
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.4
+  http: ^1.6.0
 
 dev_dependencies:
   flutter_test:
@@ -50,13 +51,34 @@ dev_dependencies:
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
+flutter_native_splash:
+  color: "#34A853"
+  # image: assets/logo_1.png
+  # image: assets/transparent.png
+  image: assets/sl.jpg
+
+  android: true
+  ios: true
+
+  android_12:
+    color: "#34A853"
+    # image: assets/logo_1.png
+    # image: assets/transparent.png
+    image: assets/sl.jpg
+
+    branding: assets/sl_1.png
 # The following section is specific to Flutter packages.
 flutter:
-
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+  assets:
+    - assets/
+    # - assets/logo.png
+    # - assets/logo_2.png
+    # - assets/logo_3.png
+    # - assets/logo_4.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:
