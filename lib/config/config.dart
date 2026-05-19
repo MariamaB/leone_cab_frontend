@@ -6,7 +6,8 @@ class Config {
     if (isProduction) {
       return 'https://api.meine-produktion.com';
     } else {
-      return 'http://10.0.2.2:5000';
+      return 'http://10.0.2.2:5000'; // Für Android Emulator
+      // return 'http://localhost:5000';
     }
   }
 }
